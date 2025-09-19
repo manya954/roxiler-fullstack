@@ -1,0 +1,13 @@
+# Node modules
+node_modules/
+npm-debug.log
+
+# Build output
+frontend/build/
+backend/node_modules/
+
+# Env files
+backend/.env
+
+# Logs
+*.log
